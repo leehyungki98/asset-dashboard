@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T07:41+09:00",
-  "fx": 1319.28,
+  "updated": "2026-12-04T17:45+09:00",
+  "fx": 1321.61,
   "quotes": {
     "277630.KS": {
-      "price": 57680.0,
-      "prevClose": 55905.0,
-      "changePct": 3.175029067167512,
+      "price": 55015.0,
+      "prevClose": 57680.0,
+      "changePct": -4.620319001386964,
       "currency": "KRW",
       "dividendMonths": [
         1,
@@ -14,7 +14,7 @@
         10
       ],
       "annualDividend": 925.0,
-      "dividendYield": 1.6036754507628295
+      "dividendYield": 1.6813596291920383
     },
     "PLUG": {
       "price": 1.24,
