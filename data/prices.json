@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T22:47+09:00",
-  "fx": 1331.11,
+  "updated": "2026-12-30T05:33+09:00",
+  "fx": 1332.03,
   "quotes": {
     "277630.KS": {
       "price": 55335.0,
@@ -17,27 +17,27 @@
       "dividendYield": 1.6716363964940817
     },
     "PLUG": {
-      "price": 1.08,
-      "prevClose": 1.11,
-      "changePct": -2.7027027027027084,
+      "price": 1.0718,
+      "prevClose": 1.08,
+      "changePct": -0.7592592592592595,
       "currency": "USD",
       "dividendMonths": [],
       "annualDividend": 0.0,
       "dividendYield": 0.0
     },
     "BLDP": {
-      "price": 1.11,
-      "prevClose": 1.12,
-      "changePct": -0.8928571428571397,
+      "price": 1.15,
+      "prevClose": 1.11,
+      "changePct": 3.603603603603589,
       "currency": "USD",
       "dividendMonths": [],
       "annualDividend": 0.0,
       "dividendYield": 0.0
     },
     "PLTR": {
-      "price": 206.82,
-      "prevClose": 208.16,
-      "changePct": -0.6437355880092199,
+      "price": 207.89,
+      "prevClose": 206.82,
+      "changePct": 0.5173580891596474,
       "currency": "USD",
       "dividendMonths": [],
       "annualDividend": 0.0,
