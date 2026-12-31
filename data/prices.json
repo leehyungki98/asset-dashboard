@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T04:59+09:00",
-  "fx": 1335.75,
+  "updated": "2026-12-31T09:55+09:00",
+  "fx": 1333.28,
   "quotes": {
     "277630.KS": {
       "price": 54835.0,
@@ -35,9 +35,9 @@
       "dividendYield": 0.0
     },
     "PLTR": {
-      "price": 210.0,
+      "price": 212.92,
       "prevClose": 208.53,
-      "changePct": 0.7049345417925457,
+      "changePct": 2.1052126792308057,
       "currency": "USD",
       "dividendMonths": [],
       "annualDividend": 0.0,
